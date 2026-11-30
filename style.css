@@ -1280,12 +1280,6 @@ body.light-mode .social-card {
     overflow-wrap: anywhere;
 }
 
-/* Les grilles ne dépassent jamais l'écran */
-.flyers-gallery,
-.social-posts {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
 /* Réduit l'écart trop grand entre les sections (padding + marge cumulés) */
 .campaign-social .campaign-content,
 .campaign-whatsapp .campaign-content {
